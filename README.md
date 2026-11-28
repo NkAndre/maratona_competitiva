@@ -15,6 +15,6 @@ Bem-vindo ao meu repositório dedicado à resolução de problemas de Programaç
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python" />
+    <img src="https://skillicons.dev/icons?i=python,javascript" />
   </a>
 </p>
