@@ -6,8 +6,7 @@ Bem-vindo ao meu repositório dedicado à resolução de problemas de Programaç
 
 ## 🚀 Plataformas Praticadas
 
-* 🟢 **LeetCode** - Foco em entrevistas técnicas e algoritmos gerais.
-* 🟡 **Codeforces** - Foco em maratonas e competições semanais.
+
 * 🔵 **Beecrowd (URI)** - Resoluções de problemas acadêmicos e maratonas regionais.
 
 ---
